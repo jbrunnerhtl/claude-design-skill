@@ -12,31 +12,31 @@ Fünf Probeseiten, gebaut nach den Regeln und Anleitungen dieses Skills. Firmen,
 
 Das Rad zeichnet sich beim Laden. Ein Klick auf einen Preis zeigt das passende Teil.
 
-![E-Bike-Werkstatt: Das Fahrrad zeichnet sich, danach wechselt die Detailzeichnung mit der gewählten Reparatur](demo/werkstatt.gif)
+![E-Bike-Werkstatt: Das Fahrrad zeichnet sich, danach wechselt die Detailzeichnung mit der gewählten Reparatur](demo/werkstatt.webp)
 
 ### Dashboard (React)
 
 Filter fliegen in die Leiste, Linie, Säulen und Zahlen gleiten zum neuen Stand.
 
-![Lagerbestand: Warengruppen und Zeitraum werden gewählt, das Diagramm passt sich an](demo/dashboard.gif)
+![Lagerbestand: Warengruppen und Zeitraum werden gewählt, das Diagramm passt sich an](demo/dashboard.webp)
 
 ### Artikel (Next.js)
 
 Beim Lesen hebt die Zeichnung das Bauteil hervor, um das es gerade geht.
 
-![Artikel über Wärmepumpen: Beim Scrollen wird jeweils ein Bauteil im Kreislauf hervorgehoben](demo/artikel.gif)
+![Artikel über Wärmepumpen: Beim Scrollen wird jeweils ein Bauteil im Kreislauf hervorgehoben](demo/artikel.webp)
 
 ### Formular in einem bestehenden React-Projekt
 
 Farben, Schrift und Button kommen vom Projekt. Die Torte zeichnet sich passend zum Geschmack.
 
-![Tortenanfrage: Mit jedem gewählten Geschmack zeichnet sich der Tortenschnitt neu](demo/formular.gif)
+![Tortenanfrage: Mit jedem gewählten Geschmack zeichnet sich der Tortenschnitt neu](demo/formular.webp)
 
 ### Auswertung in einem bestehenden Next.js-Projekt
 
 Auch hier bleibt das Aussehen des Projekts erhalten.
 
-![Auslastung einer Kletterhalle: Die Übersicht baut sich auf, danach werden einzelne Tage hervorgehoben](demo/auslastung.gif)
+![Auslastung einer Kletterhalle: Die Übersicht baut sich auf, danach werden einzelne Tage hervorgehoben](demo/auslastung.webp)
 
 ## Was drin ist
 
